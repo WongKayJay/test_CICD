@@ -47,7 +47,7 @@ jobs:
           context: .
           file: Dockerfile
           push: true
-          tags: ${{ secrets.DOCKER_HUB_USERNAME }}/springboot-for-beginners:$(date-'%Y%m%d_%H%M%S') # for current date
+          tags: ${{ secrets.DOCKER_HUB_USERNAME }}/springboot-for-beginners:latest # for current date
 
 
 
