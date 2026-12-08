@@ -33,7 +33,7 @@ jobs:
           context: .
           file: Dockerfile
           push: false
-          tags: ${{ secrets.TEST_SECRET}}/springboot-for-beginners:latest # :$(date-'%Y-%m-%d-%H-%M-%S') for current date
+          tags: ${{ secrets.TEST_SECRET}}/springboot-for-beginners:latest # :$(date-'%Y%m%d_%H%M%S') for current date
 
       - name: Login to DockerHub
         uses: docker/login-action@v4
@@ -47,7 +47,7 @@ jobs:
           context: .
           file: Dockerfile
           push: true
-          tags: ${{ secrets.DOCKER_HUB_USERNAME }}/springboot-for-beginners::$(date-'%Y-%m-%d-%H-%M-%S')
+          tags: ${{ secrets.DOCKER_HUB_USERNAME }}/springboot-for-beginners:$(date-'%Y%m%d_%H%M%S') # for current date
 
 
 
